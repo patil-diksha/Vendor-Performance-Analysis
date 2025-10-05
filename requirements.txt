@@ -1,0 +1,9 @@
+pandas
+pyodbc
+python-dotenv
+numpy
+matplotlib
+seaborn
+jupyter
+scipy
+sqlalchemy
